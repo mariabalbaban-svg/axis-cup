@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>BRAWL TOURNAMENT</title>
+<style>
+.hero{position:relative;overflow:hidden;text-align:center;padding:80px 5vw 100px;background:repeating-conic-gradient(from 0deg at 50% 60%,#35c8ff 0 8deg,#2457ff 8deg 16deg);border-bottom:6px solid var(--ink)}
+.hero>*{position:relative}
+.hero p{font-size:1.35rem;margin:20px auto 30px;background:var(--ink);display:table;padding:8px 20px;border-radius:40px}
+.hero .btn{font-size:1.8rem;background:var(--orange);animation:pulse 1.4s infinite}
+.hero img{position:absolute;width:clamp(90px,18vw,230px);bottom:-5px;left:2vw;animation:bob 3s ease-in-out infinite}
+.hero img+img{left:auto;right:2vw;animation-delay:-1.5s;filter:hue-rotate(230deg)}
+@media(max-width:700px){.hero{padding-bottom:160px}}
+@keyframes pulse{50%{scale:1.07}}@keyframes bob{50%{translate:0 -16px;rotate:4deg}}
+.card{padding:0;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s}
+.card:hover{transform:translateY(-8px)}
+.art{height:170px;display:flex;align-items:end;justify-content:center;gap:8px;font-size:4rem;border-bottom:4px solid var(--ink);background:radial-gradient(circle,var(--yellow),var(--orange) 40%,var(--red))}
+.art img{height:155px}
+.duo{background:radial-gradient(circle,#d7a6ff,var(--purple) 55%,#32106f)}
+.mega{background:radial-gradient(circle,#b9ffcb,var(--green) 35%,#08785f)}
+.body{padding:20px;display:flex;flex-direction:column;gap:14px;flex:1}
+.status{align-self:start;color:var(--ink);background:var(--green);padding:3px 14px;border-radius:30px;border:3px solid var(--ink)}
+.soon{background:var(--yellow)}.full{background:var(--red)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;flex:1}dd{text-align:right}
+.step b{font:4rem "Lilita One",sans-serif;color:var(--yellow)}
+ul.box{padding-left:44px}
+details{margin-bottom:16px}summary{cursor:pointer;font-size:1.15rem}details p{margin-top:10px}
+</style></head><body><header><a class="logo" href="index.html">BRAWL TOURNAMENT</a><nav><a href="index.html">Home</a><a href="index.html#tournaments">Tournaments</a><a href="index.html#rules">Rules</a><a href="register.html">Register</a></nav></header>
+<main><div class="hero"><h1>READY TO BRAWL?</h1><p>Join the ultimate Brawl Stars tournaments!</p><a class="btn" href="register.html">JOIN TOURNAMENT</a><img src="mascot.svg" alt=""><img src="mascot.svg" alt=""></div>
+<section id="tournaments"><h2>Pick your arena</h2><p style="text-align:center;margin-bottom:24px">Demo information: dates, prizes and slots are examples only.</p><div class="grid">
+<article class="box card"><div class="art"><img src="mascot.svg" alt="Arena fighter">🎯</div><div class="body"><span class="status">OPEN</span><h3>SOLO SHOWDOWN CUP</h3><dl><dt>Date (demo)</dt><dd>16 Jan 2027, 17:00 UTC</dd><dt>Slots (demo)</dt><dd>23 of 64 left</dd><dt>Prize pool (demo)</dt><dd>$200</dd></dl><a class="btn" href="register.html?t=solo">REGISTER NOW</a></div></article>
+<article class="box card"><div class="art duo"><img src="mascot.svg" alt="" style="filter:hue-rotate(230deg)"><img src="mascot.svg" alt="Two arena fighters" style="filter:hue-rotate(90deg)"></div><div class="body"><span class="status soon">STARTING SOON</span><h3>DUO CHAMPIONSHIP</h3><dl><dt>Date (demo)</dt><dd>2 Jan 2027, 16:00 UTC</dd><dt>Slots (demo)</dt><dd>6 of 64 left</dd><dt>Prize pool (demo)</dt><dd>$400</dd></dl><a class="btn" href="register.html?t=duo">REGISTER NOW</a></div></article>
+<article class="box card"><div class="art mega">💥<img src="mascot.svg" alt="Arena fighter" style="filter:hue-rotate(160deg)">🏆</div><div class="body"><span class="status full">FULL</span><h3>MEGA BRAWL TOURNAMENT</h3><dl><dt>Date (demo)</dt><dd>30 Jan 2027, 15:00 UTC</dd><dt>Slots (demo)</dt><dd>0 of 128 left</dd><dt>Prize pool (demo)</dt><dd>$1,000</dd></dl><a class="btn" href="register.html?t=mega">REGISTER NOW</a><small>Full: registering puts you on the waitlist.</small></div></article></div></section>
+<section><h2>How to join</h2><div class="grid"><div class="box step"><b>1</b><h3>Choose a tournament</h3><p>Check the date and press Register Now.</p></div><div class="box step"><b>2</b><h3>Send your details</h3><p>Enter your player nickname and tag.</p></div><div class="box step"><b>3</b><h3>Show up and play</h3><p>Watch your email for lobby instructions and check in 15 minutes early.</p></div></div></section>
+<section id="rules"><h2>Tournament rules</h2><ul class="box"><li>One entry per player tag in each tournament.</li><li>Play only on your own account.</li><li>No cheats, hacks, teaming with opponents or win trading.</li><li>Be respectful. Abuse leads to disqualification.</li><li>Missing check-in gives your slot to the waitlist.</li><li>Players under 18 need a parent or guardian’s permission.</li><li>Organizers settle disputes; keep screenshots of results.</li></ul></section>
+<section id="faq"><h2>FAQ</h2><details class="box"><summary>Where do I find my player tag?</summary><p>Open your profile in the game. The tag starts with #.</p></details><details class="box"><summary>Can I join more than one tournament?</summary><p>Yes. Register separately for each one.</p></details><details class="box"><summary>How does the duo tournament work?</summary><p>Each teammate registers individually. Email us both player tags to be paired.</p></details><details class="box"><summary>What if a tournament is full?</summary><p>Your registration goes on the waitlist, and we email you if a slot opens.</p></details></section></main><footer id="contact"><p class="logo">BRAWL TOURNAMENT</p><p><a href="https://discord.com" target="_blank" rel="noopener">Discord</a><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok</a><a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a></p><p>Contact (demo): <a href="mailto:hello@example.com">hello@example.com</a></p><small>This is unofficial fan content, not endorsed by Supercell. See Supercell’s Fan Content Policy: <a href="https://supercell.com/en/fan-content-policy/">supercell.com/en/fan-content-policy</a></small></footer></body></html>
